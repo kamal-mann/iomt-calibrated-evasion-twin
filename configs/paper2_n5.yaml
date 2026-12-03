@@ -1,0 +1,7 @@
+# Paper 2, N5 (PROTOCOL.md §3, H8 and ESA4): routing under the evaluation attack, on N1's windows and seeds.
+base: paper2_n1.yaml
+
+robustness:
+  routing:
+    eps: 0.25                     # H8 and ESA4 are stated at eps = 0.25
+    dense_variant: dense_expert   # ablation.variants key: same size, no routing

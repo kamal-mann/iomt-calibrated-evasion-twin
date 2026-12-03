@@ -1,0 +1,9 @@
+{
+  "attack": "apgd100x5",
+  "converged": true,
+  "max_shortfall": 0.0,
+  "cost_steps": 500,
+  "tolerance": 0.005,
+  "reference_experiment": "attack_calibration",
+  "n_rows": 16
+}

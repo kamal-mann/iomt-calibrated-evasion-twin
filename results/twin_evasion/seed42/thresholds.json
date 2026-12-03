@@ -1,0 +1,22 @@
+{
+  "quantile": 0.99,
+  "pooled": 2.7597732204477072,
+  "tau": {
+    "Blink_Camera": 2.7597732204477072,
+    "Ecobee_Camera": 0.6563381290687961,
+    "M1T_Camera": 2.7597732204477072,
+    "Multifunctional_Pager": 2.7597732204477072,
+    "Owltron_Camera": 2.7597732204477072,
+    "SenseU": 2.7597732204477072,
+    "Unprofiled_Device_002710": 2.7597732204477072
+  },
+  "n_val_windows": {
+    "Blink_Camera": 20,
+    "Ecobee_Camera": 132,
+    "M1T_Camera": 24,
+    "Multifunctional_Pager": 13,
+    "Owltron_Camera": 26,
+    "SenseU": 7,
+    "Unprofiled_Device_002710": 85
+  }
+}

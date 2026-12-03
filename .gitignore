@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.env
+*.key
+*.pem
+# public dataset (CICIoMT2024) and its processed tables: a folder or a symlink, never committed
+/data
+# model weights and fitted twins: recorded by SHA-256 in results/INPUTS_SHA256.txt, released separately
+*.pt
+*.pkl
+# smoke-test outputs
+/results/_smoke/
+/logs/_smoke/
+/results/ablation/
+/results/twin/
+# per-window outputs: archived on Zenodo, not in the repository
+*.npz

@@ -1,0 +1,11 @@
+# Paper 2, N1 (PROTOCOL.md §4): robustness curves for H1-H4 with the evaluation attack chosen by amendment A2.
+base: paper2.yaml
+
+evaluation:
+  seeds: [42, 43, 44, 45, 46]
+
+robustness:
+  max_eval_windows: 20000                          # class-balanced test sample per seed
+  eval_attack: {method: apgd, steps: 200, restarts: 10}
+  cpu_models: [bilstm_dnn]                         # two MPS out-of-memory stops in N0b
+  transfer_matrix: false                           # ESA1 runs separately (needs every model on one device)

@@ -1,0 +1,93 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "rules": {
+    "min100": {
+      "devices_with_own_tau": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "detection_clean": 0.9865906003803314,
+      "detection_attacked": 0.6792828035859821,
+      "false_alarm_benign": 0.2718271827182718,
+      "false_alarm_twin": 0.012601260126012601,
+      "d": -0.3073077967943494
+    },
+    "min50": {
+      "devices_with_own_tau": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "detection_clean": 0.9866449334419995,
+      "detection_attacked": 0.730920945395273,
+      "false_alarm_benign": 0.3668766876687669,
+      "false_alarm_twin": 0.10765076507650764,
+      "d": -0.25572398804672647
+    },
+    "min20": {
+      "devices_with_own_tau": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "detection_clean": 0.9905895137190981,
+      "detection_attacked": 0.7582613420266233,
+      "false_alarm_benign": 0.36741674167416744,
+      "false_alarm_twin": 0.1081908190819082,
+      "d": -0.23232817169247486
+    },
+    "min1": {
+      "devices_with_own_tau": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "detection_clean": 0.9906329801684326,
+      "detection_attacked": 0.7781581092094539,
+      "false_alarm_benign": 0.3715571557155715,
+      "false_alarm_twin": 0.11341134113411341,
+      "d": -0.21247487095897855
+    },
+    "pooled": {
+      "devices_with_own_tau": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "detection_clean": 0.986438467807661,
+      "detection_attacked": 0.6677098614506928,
+      "false_alarm_benign": 0.26426642664266425,
+      "false_alarm_twin": 0.00072007200720072,
+      "d": -0.3187286063569682
+    }
+  },
+  "bootstrap_frozen_rule": {
+    "false_alarm_twin": [
+      0.0030603060306030605,
+      0.012781278127812781,
+      0.057628262826282604
+    ],
+    "detection_attacked": [
+      0.6757506112469437,
+      0.6792502037489813,
+      0.6829141537625645
+    ]
+  }
+}

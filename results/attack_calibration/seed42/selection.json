@@ -1,0 +1,8 @@
+{
+  "attack": "20x10",
+  "converged": false,
+  "max_gap": 0.09909521757862993,
+  "cost_steps": 200,
+  "tolerance": 0.005,
+  "n_rows": 16
+}

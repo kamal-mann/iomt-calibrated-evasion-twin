@@ -1,0 +1,6 @@
+{
+  "lambda": 0.01,
+  "asr_twin_gated": 0.3237163814180929,
+  "asr_detector_only": 0.447921760391198,
+  "minutes": 49.5
+}

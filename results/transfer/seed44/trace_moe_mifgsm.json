@@ -1,0 +1,16 @@
+{
+  "seed": 44,
+  "surrogate": "trace_moe",
+  "attack": "mifgsm",
+  "eps": 0.25,
+  "n_attack_windows": 18019,
+  "asr": {
+    "trace_moe": 0.058327321160996703,
+    "bilstm_dnn": 0.07192408013763252,
+    "transformer": 0.055330484488595344,
+    "tfsage_lite": 0.04362062267606415,
+    "rf": 0.1031688772961874
+  },
+  "white_box": 0.058327321160996703,
+  "n1_white_box": null
+}

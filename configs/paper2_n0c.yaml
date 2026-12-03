@@ -1,0 +1,10 @@
+# Paper 2, convergence check (PROTOCOL.md §5, amendment A2): APGD 200x10 against N0b's APGD 100x5.
+# Same seed, windows, models and eps as N0 and N0b. Decision rule: A2 (compare with N0b, not with this run's union).
+base: paper2.yaml
+
+robustness:
+  calibration:
+    pgd_settings: []
+    apgd_settings: ["200x10"]
+    output_experiment: attack_calibration_n0c
+    reference_experiment: null

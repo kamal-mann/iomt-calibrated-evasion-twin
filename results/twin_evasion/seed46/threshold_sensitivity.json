@@ -1,0 +1,181 @@
+{
+  "seed": 46,
+  "quantile": 0.99,
+  "frozen_min_windows": 100,
+  "n_val_windows": {
+    "Blink_Camera": 20,
+    "Ecobee_Camera": 132,
+    "M1T_Camera": 24,
+    "Multifunctional_Pager": 12,
+    "Owltron_Camera": 26,
+    "SenseU": 7,
+    "Unprofiled_Device_002710": 85
+  },
+  "rules": {
+    "min100": {
+      "min_windows": 100,
+      "devices_with_own_tau": 1,
+      "detection_clean": 0.9887530562347189,
+      "detection_attacked": 0.66960065199674,
+      "detector_alone_clean": 0.9883727248030426,
+      "detector_alone_attacked": 0.5277370279815268,
+      "false_alarm_benign": 0.40504050405040504,
+      "n_attack": 18405,
+      "n_benign": 1111,
+      "d": -0.31915240423797886,
+      "false_alarm_twin": 0.012601260126012601,
+      "false_alarm_twin_per_host": {
+        "Blink_Camera": 0.0,
+        "Ecobee_Camera": 0.023809523809523808,
+        "M1T_Camera": 0.0,
+        "MQTT_Broker_attacks": 1.0,
+        "Multifunctional_Pager": 0.0,
+        "Owltron_Camera": 0.0,
+        "SenseU": 0.0,
+        "Unprofiled_Device_002710": 0.0
+      }
+    },
+    "min50": {
+      "min_windows": 50,
+      "devices_with_own_tau": 2,
+      "detection_clean": 0.9888073892963869,
+      "detection_attacked": 0.7226297201847324,
+      "detector_alone_clean": 0.9883727248030426,
+      "detector_alone_attacked": 0.5277370279815268,
+      "false_alarm_benign": 0.5103510351035103,
+      "n_attack": 18405,
+      "n_benign": 1111,
+      "d": -0.2661776691116545,
+      "false_alarm_twin": 0.11791179117911792,
+      "false_alarm_twin_per_host": {
+        "Blink_Camera": 0.0,
+        "Ecobee_Camera": 0.023809523809523808,
+        "M1T_Camera": 0.0,
+        "MQTT_Broker_attacks": 1.0,
+        "Multifunctional_Pager": 0.0,
+        "Owltron_Camera": 0.0,
+        "SenseU": 0.0,
+        "Unprofiled_Device_002710": 0.27209302325581397
+      }
+    },
+    "min20": {
+      "min_windows": 20,
+      "devices_with_own_tau": 5,
+      "detection_clean": 0.9920130399348003,
+      "detection_attacked": 0.7473512632436837,
+      "detector_alone_clean": 0.9883727248030426,
+      "detector_alone_attacked": 0.5277370279815268,
+      "false_alarm_benign": 0.5103510351035103,
+      "n_attack": 18405,
+      "n_benign": 1111,
+      "d": -0.24466177669111655,
+      "false_alarm_twin": 0.11791179117911792,
+      "false_alarm_twin_per_host": {
+        "Blink_Camera": 0.0,
+        "Ecobee_Camera": 0.023809523809523808,
+        "M1T_Camera": 0.0,
+        "MQTT_Broker_attacks": 1.0,
+        "Multifunctional_Pager": 0.0,
+        "Owltron_Camera": 0.0,
+        "SenseU": 0.0,
+        "Unprofiled_Device_002710": 0.27209302325581397
+      }
+    },
+    "min1": {
+      "min_windows": 1,
+      "devices_with_own_tau": 7,
+      "detection_clean": 0.9920130399348003,
+      "detection_attacked": 0.7679978266775332,
+      "detector_alone_clean": 0.9883727248030426,
+      "detector_alone_attacked": 0.5277370279815268,
+      "false_alarm_benign": 0.5139513951395139,
+      "n_attack": 18405,
+      "n_benign": 1111,
+      "d": -0.22401521325726703,
+      "false_alarm_twin": 0.12331233123312331,
+      "false_alarm_twin_per_host": {
+        "Blink_Camera": 0.0,
+        "Ecobee_Camera": 0.023809523809523808,
+        "M1T_Camera": 0.0,
+        "MQTT_Broker_attacks": 1.0,
+        "Multifunctional_Pager": 0.02631578947368421,
+        "Owltron_Camera": 0.0,
+        "SenseU": 0.2777777777777778,
+        "Unprofiled_Device_002710": 0.27209302325581397
+      }
+    },
+    "pooled": {
+      "min_windows": null,
+      "devices_with_own_tau": 0,
+      "detection_clean": 0.9886443901113828,
+      "detection_attacked": 0.6565607171964141,
+      "detector_alone_clean": 0.9883727248030426,
+      "detector_alone_attacked": 0.5277370279815268,
+      "false_alarm_benign": 0.39783978397839787,
+      "n_attack": 18405,
+      "n_benign": 1111,
+      "d": -0.33208367291496876,
+      "false_alarm_twin": 0.0009000900090009,
+      "false_alarm_twin_per_host": {
+        "Blink_Camera": 0.0,
+        "Ecobee_Camera": 0.0,
+        "M1T_Camera": 0.0,
+        "MQTT_Broker_attacks": 1.0,
+        "Multifunctional_Pager": 0.0,
+        "Owltron_Camera": 0.0,
+        "SenseU": 0.0,
+        "Unprofiled_Device_002710": 0.0
+      }
+    }
+  },
+  "bootstrap_frozen_rule": {
+    "n_boot": 1000,
+    "false_alarm_twin": [
+      0.0027002700270027003,
+      0.013501350135013501,
+      0.07200720072007201
+    ],
+    "detection_attacked": [
+      0.6661233360499864,
+      0.669437652811736,
+      0.673520782396088
+    ],
+    "tau": {
+      "Blink_Camera": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ],
+      "Ecobee_Camera": [
+        0.5215270175939635,
+        0.654189838770725,
+        0.7146319544064668
+      ],
+      "M1T_Camera": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ],
+      "Multifunctional_Pager": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ],
+      "Owltron_Camera": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ],
+      "SenseU": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ],
+      "Unprofiled_Device_002710": [
+        2.686518846023339,
+        2.759776188218785,
+        2.8734171905888175
+      ]
+    }
+  }
+}

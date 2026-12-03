@@ -1,0 +1,9 @@
+{
+  "attack": "apgd200x10",
+  "converged": true,
+  "max_shortfall": 0.0,
+  "cost_steps": 2000,
+  "tolerance": 0.005,
+  "reference_experiment": null,
+  "n_rows": 16
+}

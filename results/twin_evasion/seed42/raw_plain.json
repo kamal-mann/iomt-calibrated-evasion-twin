@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "eps": 0.25,
+  "budget_ratio": {
+    "Header_Length": 1.0,
+    "Rate": 0.03428056836128235,
+    "Tot sum": 1.0,
+    "Min": 1.0,
+    "Max": 1.0,
+    "AVG": 1.0,
+    "Std": 1.0,
+    "Tot size": 1.0,
+    "IAT": 1.0,
+    "Number": 1.0,
+    "Variance": 1.0
+  },
+  "n_mutable": 8,
+  "asr": 0.34300461831024176,
+  "h5": {
+    "n_evaded": 6313,
+    "n_benign": 1111,
+    "auroc_adv": 0.7999367812593077,
+    "auroc_clean": 0.7990031856028942,
+    "d": 0.0009335956564134884
+  },
+  "gated": {
+    "detection_clean": 0.9834827492529205,
+    "detection_attacked": 0.739092637870144,
+    "detector_alone_clean": 0.9827764194512361,
+    "detector_alone_attacked": 0.6569953816897582,
+    "false_alarm_benign": 0.016201620162016202,
+    "n_attack": 18405,
+    "n_benign": 1111,
+    "d": -0.24439011138277644
+  },
+  "minutes": 54.8
+}

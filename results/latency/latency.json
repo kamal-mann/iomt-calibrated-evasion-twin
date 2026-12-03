@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "machine": "macOS-15.3.1-arm64-arm-64bit",
+  "processor": "arm",
+  "torch": "2.15.0",
+  "detector": [
+    {
+      "threads": 1,
+      "batch1": {
+        "median_ms": 0.6885410111863166,
+        "p95_ms": 0.6932913456694223,
+        "n": 994
+      },
+      "batch256_windows_per_s": 5362.681906099669
+    },
+    {
+      "threads": 16,
+      "batch1": {
+        "median_ms": 1.7077914963010699,
+        "p95_ms": 3.047870949376373,
+        "n": 994
+      },
+      "batch256_windows_per_s": 5907.663886518056
+    }
+  ],
+  "detector_parameters": 684081,
+  "detector_weights_mb": 2.6095619201660156,
+  "twin": {
+    "state_per_record": {
+      "median_ms": 25.48308299446944,
+      "p95_ms": 27.210500101500656,
+      "n": 994
+    },
+    "delta_per_window": {
+      "median_ms": 0.018708000425249338,
+      "p95_ms": 0.08673770789755507,
+      "n": 994
+    },
+    "state_batched": {
+      "64": {
+        "per_record_ms": 0.389230468954338,
+        "per_call_ms": 24.91075001307763
+      },
+      "256": {
+        "per_record_ms": 0.10006705861087539,
+        "per_call_ms": 25.6171670043841
+      },
+      "1024": {
+        "per_record_ms": 0.024486450200811305,
+        "per_call_ms": 25.074125005630776
+      }
+    }
+  },
+  "twin_profiles": 41,
+  "twin_profiles_kb": 24.984375,
+  "state_estimator_kb": 544.3515625
+}

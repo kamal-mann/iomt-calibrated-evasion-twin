@@ -1,0 +1,10 @@
+# Paper 2, step N0b (PROTOCOL.md §5, amendment A1): the extended attack calibration after N0 did not converge.
+# Same seed, windows, models and eps as N0; restarts are success-aware; the N0 union is the reference.
+base: paper2.yaml
+
+robustness:
+  calibration:
+    pgd_settings: ["100x1", "100x5", "100x10", "200x1", "200x5", "200x10", "500x1", "500x5"]
+    apgd_settings: ["100x5"]
+    output_experiment: attack_calibration_n0b
+    reference_experiment: attack_calibration

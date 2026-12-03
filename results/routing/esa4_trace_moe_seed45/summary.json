@@ -1,0 +1,14 @@
+{
+  "seed": 45,
+  "eps": 0.25,
+  "device": "mps",
+  "n_eval_windows": 19074,
+  "agreement_with_n1": 1.0,
+  "asr": 0.08067916990345134,
+  "asr_n1": 0.08067916990345134,
+  "n_evaded": 1454,
+  "n_not_evaded": 16568,
+  "flip_rate_evaded": 0.16850068775790922,
+  "flip_rate_not_evaded": 0.29152583293095125,
+  "difference": -0.12302514517304203
+}

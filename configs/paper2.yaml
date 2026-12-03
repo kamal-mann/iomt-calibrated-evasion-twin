@@ -1,0 +1,14 @@
+# Paper 2 runs (evasion robustness with a Digital Twin). Same model and training settings as the trained
+# detectors it reuses (default_v2.yaml); outputs stay inside this repository.
+base: default_v2.yaml
+
+paths:
+  results_dir: results
+  logs_dir: logs
+  documents_dir: documents
+
+robustness:
+  calibration:
+    # Fine-tuned models from the 3-seed pilot, imported into results/robustness_pilot/ (see README, "Inputs").
+    # Kept apart from results/robustness/, which step 06 fills with this paper's own runs.
+    finetuned_experiment: robustness_pilot

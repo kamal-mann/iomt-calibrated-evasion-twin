@@ -1,0 +1,33 @@
+# Training configuration of the reused detectors (TRACE-MoE and the neural baselines).
+#
+# Differences from default.yaml:
+#   - small classes are oversampled, so every class contributes max_windows_per_class windows per epoch
+#     (by sampling with replacement); without it the rarest class received about 45 gradient updates per
+#     epoch against about 60,000 for the largest;
+#   - focal_gamma 1.0 instead of 2.0: logit adjustment, focal loss and class-balanced sampling all upweight
+#     rare classes, and stacking all three made the models memorise the few rare-class windows;
+#   - dropout 0.2 instead of 0.1, and up to 50 epochs with patience 10, against early overfitting.
+#
+# Validation windows use stride 16 (inherited), about 59,000 windows, so a single good epoch on validation can
+# decide the checkpoint; all seeds share this setting.
+
+base: default.yaml
+
+paths:
+  results_dir: results_v2
+  documents_dir: documents_v2
+  logs_dir: logs_v2
+  # processed_dir and ciciomt_csv_dir are inherited
+
+data:
+  oversample_small_classes: true
+
+model:
+  dropout: 0.2
+
+loss:
+  focal_gamma: 1.0
+
+train:
+  epochs: 50
+  patience: 10

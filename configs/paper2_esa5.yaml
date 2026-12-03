@@ -1,0 +1,13 @@
+# Paper 2, ESA5 (PROTOCOL.md §5, A5): fine-tuning against APGD instead of 5-step PGD, TRACE-MoE and Transformer,
+# seeds 42-46 (A5, A6), evaluated with the evaluation attack at eps 0.25 and 0.5 on N1's windows. Compared with N1.
+base: paper2_n1.yaml
+
+evaluation:
+  seeds: [42, 43, 44, 45, 46]        # A5: 42-44; A6 (2026-11-27): extended to 45-46, same settings
+
+robustness:
+  experiment: robustness_esa5        # results/robustness_esa5/; N1's results/robustness/ is never touched
+  models: [trace_moe, transformer]
+  epsilons: [0.25, 0.5]
+  curves: [adv_finetuned]            # the clean curve is N1's
+  adv_ft_attack: {method: apgd, steps: 20}

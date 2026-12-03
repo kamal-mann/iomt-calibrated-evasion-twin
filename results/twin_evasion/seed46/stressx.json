@@ -1,0 +1,30 @@
+{
+  "seed": 46,
+  "eps": 0.25,
+  "best_lambda": 1000.0,
+  "asr_twin_unaware_vs_detector": 0.9973920130399349,
+  "asr_twin_aware_vs_twin_gated": 0.005161640858462374,
+  "d": 0.9922303721814725,
+  "ci": [
+    0.9909263787014398,
+    0.993480032599837
+  ],
+  "seed_verdict": "SUPPORTED (strong)",
+  "per_lambda": {
+    "100.0": {
+      "lambda": 100.0,
+      "asr_twin_gated": 0.0013039934800325999,
+      "asr_detector_only": 0.5494159195870687,
+      "minutes": 54.7
+    },
+    "1000.0": {
+      "lambda": 1000.0,
+      "asr_twin_gated": 0.005161640858462374,
+      "asr_detector_only": 0.3389296386851399,
+      "minutes": 55.9
+    }
+  },
+  "n_mutable": 39,
+  "median_dn_attack_clean": 2.62843792848493,
+  "median_dn_attack_after": 12.581463251329481
+}

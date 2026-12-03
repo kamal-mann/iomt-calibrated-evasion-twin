@@ -1,0 +1,25 @@
+# Paper 2, H5 on the per-device data and its gate (PROTOCOL.md §5, A3). Same attack, windows sampler and training
+# settings as N1; the per-device detector and the twin are reused (scripts/import_inputs.sh).
+base: paper2_n1.yaml
+
+twin:
+  rows_dir: data/processed/twin/device   # per-device rows of scripts/14_pcap_extract.py
+  devices: configs/twin_devices.json      # twinned hosts
+  labels: file                            # a row keeps its capture's label
+  cap: 50000                              # max consecutive rows per (capture, device)
+  min_support: 200                        # rows a profile needs, else it falls back state -> device -> fleet
+  shrinkage: 50                           # prior strength (rows) of the shrinkage toward the fleet profile
+  mlp_hidden: 64                          # width of the detector's (unused) twin input block, as trained
+  eps: [0.25, 0.5]
+  gate_seed: 42
+  gate_eps: 0.25
+  gate_margin: -0.05
+  # A4: H6 thresholds and the H7 twin-aware attack
+  h6_quantile: 0.99                       # 1% of benign validation windows alarm, per device
+  h6_min_val_windows: 100                 # fewer -> the pooled threshold of all twinned devices
+  h7_lambdas: [0.01, 0.03, 0.1, 0.3, 1]
+  h7_eps: 0.25
+  stress_lambdas: [0.1, 1, 10]             # A8 (ESA6): twin-aware λ with every feature mutable
+  raw_lambdas: [1]                         # A11 (ESA7): twin-aware λ under raw benign budgets (H7: best λ = 1 on every seed)
+  raw_iqr_windows: 200000                  # A11: training windows sampled for the benign raw IQR
+  threshold_rules: [100, 50, 20, 1, null]  # step 26: min benign val windows for an own τ (null: pooled only)
